@@ -1,1 +1,1 @@
-Welcome to the BuildYourOwnHaskellCompiler wiki!
+Welcome to the BuildYourOwnHaskellCompiler wiki.
